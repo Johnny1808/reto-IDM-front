@@ -1,0 +1,10 @@
+# Dependencias de Node
+node_modules/
+
+# Reportes y resultados de pruebas de Playwright
+playwright-report/
+test-results/
+
+# Archivos de entorno y logs
+.env
+npm-debug.log*
